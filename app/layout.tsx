@@ -38,7 +38,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI legal drafting and review for law firms, in-house teams and businesses without counsel. Contract drafting from your templates, redlining against your playbook, plain-English summaries, and obligation tracking.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
