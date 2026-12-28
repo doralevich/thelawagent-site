@@ -34,10 +34,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Load Your Playbook",
-    body: "Your templates, your standard positions, and the terms you hold firm on. Connect the tools your documents already live in, and set the line an attorney must always cross before anything moves. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "Your templates, your standard positions, and the terms you hold firm on. Connect the tools your documents already live in, and set the line an attorney must always cross before anything moves. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -121,7 +121,7 @@ export const FAQS = [
   },
   {
     q: "How long does it take to get up and running?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your templates, your standard positions, and what it drafts, reviews and escalates. Your agent is built from it and running as soon as you connect your tools. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your templates, your standard positions, and what it drafts, reviews and escalates. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Does it work for our practice area?",
@@ -129,6 +129,6 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "You can build your agent online and see the price before you pay anything. For a deployment scoped to your systems, document volume and how much you want the agent to own, book a consultation and we will give you a number.",
+    a: "It depends on your systems, your document volume and how much you want the agent to own. Book a discovery call and we will scope it with you.",
   },
 ];
