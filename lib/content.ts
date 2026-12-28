@@ -127,8 +127,4 @@ export const FAQS = [
     q: "Does it work for our practice area?",
     a: "Setup asks which areas you actually work in and then asks about each one specifically: litigation is not corporate, patent prosecution is not trademark enforcement, and plaintiff-side is not defense. The agent is configured for the practice you have rather than for law in general.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your systems, your document volume and how much you want the agent to own. Book a discovery call and we will scope it with you.",
-  },
 ];

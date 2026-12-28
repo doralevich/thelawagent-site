@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "Tool compatibility, setup time, privilege and confidentiality, cost, practice areas, and where The Law Agent stops and an attorney takes over.",
+    "Tool compatibility, privilege and confidentiality, practice areas, and where The Law Agent stops and an attorney takes over.",
   path: "/faq",
   keywords: [
     "legal AI FAQ",
-    "legal AI cost",
     "legal AI tool compatibility",
-    "AI agent setup time",
   ],
 });
 
